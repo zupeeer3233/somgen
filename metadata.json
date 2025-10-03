@@ -1,0 +1,5 @@
+{
+  "name": "SOMGEN",
+  "description": "A professional-grade web application for generating images and videos using the Gemini API. It supports both single and bulk generation modes with advanced features like batch processing, individual and zipped downloads, and a clean, modern user interface.",
+  "requestFramePermissions": []
+}
